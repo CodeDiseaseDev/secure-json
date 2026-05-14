@@ -1,0 +1,19 @@
+# CMake/build outputs
+cmake-build-*/
+build/
+out/
+
+# CLion / JetBrains
+.idea/
+*.iml
+
+# Binaries / objects
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+
+# Misc
+.DS_Store
